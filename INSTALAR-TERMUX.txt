@@ -1,0 +1,25 @@
+ASTA v1.0 — INSTALAÇÃO NO TERMUX
+
+1) Atualize o Termux e instale Node.js e Git:
+   pkg update -y && pkg upgrade -y
+   pkg install nodejs-lts git -y
+
+2) Clone o repositório:
+   git clone https://github.com/K4znox-Dev/asta-v1.0.git
+   cd asta-v1.0
+
+3) Instale as dependências:
+   npm install
+
+4) Crie e edite as configurações:
+   cp .env.example .env
+   nano .env
+
+5) Inicie:
+   npm start
+
+Na primeira execução, escolha 1 para QR Code ou 2 para código de pareamento.
+Para pareamento, informe seu telefone com código do país e DDD, somente números.
+Exemplo brasileiro: 5511999999999.
+
+IMPORTANTE: esta versão fixa Baileys 7.2.4, que usa dependências publicadas no npm e evita a dependência Git antiga que causou EALLOWGIT no Termux. Requer Node.js 20+.
